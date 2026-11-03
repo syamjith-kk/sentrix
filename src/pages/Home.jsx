@@ -1,4 +1,5 @@
 import { useLayoutEffect, useRef, useState } from 'react'
+import { Link } from 'react-router-dom'
 import gsap from 'gsap'
 import { ScrollTrigger } from 'gsap/ScrollTrigger'
 import NetworkCanvas from '../components/NetworkCanvas'
@@ -97,6 +98,8 @@ export default function Home() {
           <a href="#threat">Threat</a>
           <a href="#how">How it works</a>
           <a href="#team">Team</a>
+          <Link to="/official-login">Officials</Link>
+          <Link to="/login" className="keep">Login</Link>
           <a href="#contact" className="btn-sm">Book a demo</a>
         </div>
       </nav>
@@ -231,7 +234,14 @@ export default function Home() {
       {/* 10. FOOTER */}
       <footer className="footer">
         <a href="#top" className="logo">SENTRIX<span>.</span></a>
-        <div className="mono foot-links"><a href="#threat">Threat</a><a href="#how">How it works</a><a href="#team">Team</a><a href="#contact">Contact</a></div>
+        <div className="mono foot-links">
+          <a href="#threat">Threat</a>
+          <a href="#how">How it works</a>
+          <a href="#team">Team</a>
+          <a href="#contact">Contact</a>
+          <Link to="/login">User login</Link>
+          <Link to="/official-login">Officials login</Link>
+        </div>
         <div className="mono socials"><a href="#">in</a><a href="#">gh</a><a href="#">x</a></div>
         <p className="mono small">© {new Date().getFullYear()} Sentrix. All rights reserved.</p>
       </footer>
